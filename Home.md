@@ -146,7 +146,6 @@ git push
 
 <img width="728" height="306" alt="image" src="https://github.com/user-attachments/assets/d196cf8a-4698-408e-a63f-f663a969a742" />
 
-<img width="723" height="309" alt="image" src="https://github.com/user-attachments/assets/e76cff85-1ea6-46bc-b78e-2d42ffc6ce57" />
 
 <img width="736" height="391" alt="image" src="https://github.com/user-attachments/assets/f61c73aa-3f58-437e-92ac-3d05593b0205" />
 
