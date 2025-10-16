@@ -137,3 +137,22 @@ git push
 * Abrir el archivo README.md y verificar que la línea que agregaste en GitHub
 # Cambio en GitHub
 * Este cambio fue hecho directamente en GitHub
+
+<img width="726" height="212" alt="image" src="https://github.com/user-attachments/assets/020607cf-1914-4a18-95ec-e92b7bda7a4a" />
+
+<img width="719" height="302" alt="image" src="https://github.com/user-attachments/assets/f3da2737-7a1b-46b0-84b6-24a642af4986" />
+
+<img width="719" height="263" alt="image" src="https://github.com/user-attachments/assets/1a8c3f9e-9482-4c76-854f-0b562018abc8" />
+
+<img width="728" height="306" alt="image" src="https://github.com/user-attachments/assets/d196cf8a-4698-408e-a63f-f663a969a742" />
+
+<img width="723" height="309" alt="image" src="https://github.com/user-attachments/assets/e76cff85-1ea6-46bc-b78e-2d42ffc6ce57" />
+
+<img width="736" height="391" alt="image" src="https://github.com/user-attachments/assets/f61c73aa-3f58-437e-92ac-3d05593b0205" />
+
+<img width="719" height="408" alt="image" src="https://github.com/user-attachments/assets/57151b19-5212-445b-9dcb-3fba230603b3" />
+
+<img width="715" height="305" alt="image" src="https://github.com/user-attachments/assets/78d1d821-6490-41a2-8a76-423e2fe4797e" />
+
+<img width="1691" height="949" alt="image" src="https://github.com/user-attachments/assets/a8e2bf93-f5e3-482b-be11-7fb30d3a9504" />
+
